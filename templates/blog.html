@@ -1,0 +1,120 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="hero">
+  <div class="container">
+    <h1>Unleash Your Language Model Potential</h1>
+    <p>Transform your data into insights with my expert guidance on fine-tuning small language models.</p>
+    <button type="button" class="btn btn-primary">Get Started</button>
+    <button type="button" class="btn btn-secondary">Learn More</button>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <h2>My Expertise</h2>
+    <p>Proficient in Python, TensorFlow, PyTorch, and natural language processing techniques.</p>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">Python</h5>
+            <p class="card-text">Expert in writing clean and efficient code.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">TensorFlow</h5>
+            <p class="card-text">Skilled in building and deploying machine learning models.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">PyTorch</h5>
+            <p class="card-text">Familiarity with deep learning frameworks for research and development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Services Offered</h2>
+    <p>Fine-tuning, deployment, and ongoing support for your language models.</p>
+    <ol>
+      <li><strong>Custom Solutions:</strong> Tailored approaches to meet your unique needs.</li>
+      <li><strong>Deployment Support:</strong> Assistance with setting up and integrating models.</li>
+      <li><strong>Ongoing Support:</strong> Regular updates and maintenance to keep your models running smoothly.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Blog Posts</h2>
+    <p>Stay updated with the latest developments in AI and language modeling.</p>
+    <div class="accordion" id="accordionExample">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            Fine-Tuning Small Language Models: A Beginner's Guide
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            In this guide, we'll explore the basics of fine-tuning small language models, covering essential concepts and practical steps.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            The Role of Natural Language Processing in Modern AI
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            Discover how NLP is revolutionizing various industries, from healthcare to finance, and learn about its key components.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            Best Practices for Deploying Language Models
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            Learn tips and tricks for successfully deploying language models, ensuring optimal performance and reliability.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p>Have questions? Let's connect!</p>
+    <form>
+      <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+        <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+      </div>
+      <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Message</label>
+        <textarea class="form-control" id="exampleInputPassword1"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+  </div>
+</section>
+{% endblock %}
