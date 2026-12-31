@@ -1,28 +1,111 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-</head>
-<body>
-  <header>
-    <h1>My Portfolio</h1>
-    <nav>
-      <ul>
-        <li><a href="{{ url_for('index') }}">Home</a></li>
-        <li><a href="{{ url_for('projects') }}">Projects</a></li>
-        <li><a href="{{ url_for('contact') }}">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    {% block content %}
-    {% endblock %}
-  </main>
-  <footer>
-    <p>&copy; 2023 My Portfolio</p>
-  </footer>
-</body>
-</html>
+{% extends 'base.html' %}
+{% block content %}
+<div class="hero">
+  <div class="container">
+    <h1>Unleash Your Language Model Potential</h1>
+    <p>Transform your data into insights with my expert guidance on fine-tuning small language models.</p>
+    <button type="button" class="btn btn-primary">Get Started</button>
+    <button type="button" class="btn btn-secondary">Learn More</button>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <h2>My Expertise</h2>
+    <p>Proficient in Python, TensorFlow, PyTorch, and natural language processing techniques.</p>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">Python</h5>
+            <p class="card-text">Expert in writing clean and efficient code.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">TensorFlow</h5>
+            <p class="card-text">Skilled in building and deploying machine learning models.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">PyTorch</h5>
+            <p class="card-text">Familiarity with deep learning frameworks for research and development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Services Offered</h2>
+    <p>Fine-tuning, deployment, and ongoing support for your language models.</p>
+    <ol>
+      <li><strong>Consultation:</strong> Initial assessment and planning.</li>
+      <li><strong>Development:</strong> Building custom models tailored to your needs.</li>
+      <li><strong>Deployment:</strong> Setting up and integrating models into production environments.</li>
+      <li><strong>Support:</strong> Ongoing maintenance and troubleshooting.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Recent Projects</h2>
+    <p>Explore some of my latest projects showcasing my expertise in fine-tuning small language models.</p>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">Sentiment Analysis Tool</h5>
+            <p class="card-text">Developed a tool to analyze customer feedback using BERT.</p>
+            <a href="{{ url_for('projects') }}" class="btn btn-primary">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">Chatbot Integration</h5>
+            <p class="card-text">Integrated a pre-trained model into a web application for customer support.</p>
+            <a href="{{ url_for('projects') }}" class="btn btn-primary">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">Text Classification System</h5>
+            <p class="card-text">Built a system to classify news articles into categories using RoBERTa.</p>
+            <a href="{{ url_for('projects') }}" class="btn btn-primary">View Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Contact Me</h2>
+    <p>Have any questions? Let's connect!</p>
+    <form>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="3" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+  </div>
+</section>
+{% endblock %}

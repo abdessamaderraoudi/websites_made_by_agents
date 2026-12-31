@@ -1,33 +1,119 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-</head>
-<body>
-    <header>
-        <h1>My Portfolio</h1>
-    </header>
-    <nav>
-        <ul>
-            {% if 'home' in request.endpoint %}
-                <li><a href="{{ url_for('index') }}">Home</a></li>
-            {% endif %}
-            {% if 'projects' in request.endpoint %}
-                <li><a href="{{ url_for('projects') }}">Projects</a></li>
-            {% endif %}
-            {% if 'contact' in request.endpoint %}
-                <li><a href="{{ url_for('contact') }}">Contact</a></li>
-            {% endif %}
-        </ul>
-    </nav>
-    <main>
-        {% block content %}{% endblock %}
-    </main>
-    <footer>
-        <p>&copy; 2023 My Portfolio</p>
-    </footer>
-</body>
-</html>
+{% extends 'base.html' %}
+{% block content %}
+<div class="hero">
+  <div class="container">
+    <h1>Unleash Your Language Model Potential</h1>
+    <p>Transform your data into insights with my expert guidance on fine-tuning small language models.</p>
+    <button type="button" class="btn btn-primary">Get Started</button>
+    <button type="button" class="btn btn-secondary">Learn More</button>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <h2>My Expertise</h2>
+    <p>Proficient in Python, TensorFlow, PyTorch, and natural language processing techniques.</p>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">Python</h5>
+            <p class="card-text">Expert in writing clean and efficient code.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">TensorFlow</h5>
+            <p class="card-text">Skilled in building and deploying machine learning models.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">PyTorch</h5>
+            <p class="card-text">Familiarity with deep learning frameworks for research and development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Services Offered</h2>
+    <p>Fine-tuning, deployment, and ongoing support for your language models.</p>
+    <ol>
+      <li><strong>Custom Solutions:</strong> Tailored approaches to meet your unique needs.</li>
+      <li><strong>Deployment Support:</strong> Assistance with setting up and integrating models.</li>
+      <li><strong>Ongoing Support:</strong> Regular updates and maintenance to keep your models running smoothly.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>FAQ</h2>
+    <div id="accordion">
+      <div class="card">
+        <div class="card-header" id="headingOne">
+          <h5 class="mb-0">
+            <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+              What types of projects can you handle?
+            </button>
+          </h5>
+        </div>
+
+        <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#accordion">
+          <div class="card-body">
+            I specialize in fine-tuning small language models for various applications including chatbots, sentiment analysis, and more.
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header" id="headingTwo">
+          <h5 class="mb-0">
+            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              How do you ensure model accuracy?
+            </button>
+          </h5>
+        </div>
+        <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
+          <div class="card-body">
+            Through rigorous testing and validation using diverse datasets.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Recent Projects</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">Sentiment Analysis Tool</h5>
+            <p class="card-text">Developed a tool to analyze customer feedback using BERT.</p>
+            <a href="{{ url_for('projects') }}" class="btn btn-primary">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">Chatbot Integration</h5>
+            <p class="card-text">Integrated a pre-trained model into a web application for customer support.</p>
+            <a href="{{ url_for('projects') }}" class="btn btn-primary">View Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
